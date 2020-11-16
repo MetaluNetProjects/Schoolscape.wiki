@@ -63,7 +63,7 @@ le bouton vitesse à 5 leds multiplie la vitesse.
 Et le bouton on/off.
 --------------------------------------------------------------------------------------------
 * Le Plat de cantine, Track-pad mélodique auto-tuné :
-
+![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/Plat.png)
 Quand on appui, qu'on laisse appuyé (ou cliqué avec sa souris si on est sur un ordi) et que l'on glisse de haut en bas et de droite à gauche, on voit un petit bidon sous son doigt, et on va créer en dessinant une mélodie, haut/bas = hauteur de la note, et droite/gauche = vitesse des notes.
 Les mouvements sont enregistrés et peuvent tourner en boucle si on démute, permettant ainsi de créer facilement des petites mélodies.
 Le bouton blanc reset pour effacer son mouvement (et sa mélodie par la même occasion).
@@ -71,7 +71,7 @@ Le bouton on/off comme d'hab.
 Et le bouton justesse qui permet de s'accorder à l'accord harmonique préprogrammé.
 --------------------------------------------------------------------------------------------
 * Le Portail, time-stretcheur granulaire à dispersion temporelle aléatoire :
-
+![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/GRI.png)
 Quand on appui, qu'on laisse appuyé (ou cliqué avec sa souris si on est sur un ordi) et que l'on glisse de haut en bas et de droite à gauche, on voit une petite cuillère en bois sous son doigt, et on va jouer en dessinant le déroulé du son enregistré, haut/bas = dispersion des granules de son, et droite/gauche = position temporel du son enregistré.
 Les mouvements sont enregistrés et peuvent tourner en boucle si on démute, permettant ainsi de créer facilement des petites séquences.
 Le bouton blanc reset pour effacer son mouvement (et sa séquences par la même occasion).
@@ -79,14 +79,15 @@ Le bouton on/off comme d'hab.
 Et le bouton programmation qui permet de changer le type de stretch et d'effets
 --------------------------------------------------------------------------------------------
 * Les Béchers, Track-pad de basse mélodique auto-tuné :
-
+![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/Bechers.png)
 Quand on appui, qu'on laisse appuyé (ou cliqué avec sa souris si on est sur un ordi) et que l'on glisse de haut en bas et de droite à gauche, on voit un petit débouche-chiotte sous son doigt, et on va créer en dessinant une mélodie, haut/bas = hauteur de la note, et droite/gauche = vitesse des notes.
 Les mouvements sont enregistrés et peuvent tourner en boucle si on démute, permettant ainsi de créer facilement des petites mélodies.
 Le bouton blanc reset pour effacer son mouvement (et sa mélodie par la même occasion).
 Le bouton on/off comme d'hab.
 Et le bouton justesse qui permet de s'accorder à la note de basse préprogrammée.
+--------------------------------------------------------------------------------------------
 La règle, Track-pad de soliste mélodique auto-tuné :
-
+![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/REG.png)
 Quand on appui, qu'on laisse appuyé (ou cliqué avec sa souris si on est sur un ordi) et que l'on glisse de haut en bas et de droite à gauche, on voit une grande règle métallique sous son doigt, et on va créer en dessinant une mélodie, haut/bas = hauteur de la note, et droite/gauche = vitesse des notes.
 Les mouvements sont enregistrés et peuvent tourner en boucle si on démute, permettant ainsi de créer facilement des petites mélodies.
 Le bouton blanc reset pour effacer son mouvement (et sa mélodie par la même occasion).
@@ -94,7 +95,7 @@ Le bouton on/off comme d'hab.
 Et le bouton justesse qui permet de s'accorder à la gamme harmonique préprogrammée.
 --------------------------------------------------------------------------------------------
 * Le Sifflet, Track-pad mélodique auto-tuné :
-
+![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/Sifflet.png)
 Quand on appui, qu'on laisse appuyé (ou cliqué avec sa souris si on est sur un ordi) et que l'on glisse de haut en bas et de droite à gauche, on voit un aspirateur sous son doigt, et on va créer en dessinant une mélodie, haut/bas = hauteur de la note, et droite/gauche = vitesse des notes.
 Les mouvements sont enregistrés et peuvent tourner en boucle si on démute, permettant ainsi de créer facilement des petites mélodies.
 Le bouton blanc reset pour effacer son mouvement (et sa mélodie par la même occasion).
@@ -102,7 +103,7 @@ Le bouton on/off comme d'hab.
 Et le bouton justesse qui permet de s'accorder à l'accord harmonique préprogrammé
 --------------------------------------------------------------------------------------------
 * Les verres, Track-pad de soliste mélodique auto-tuné :
-
+![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/VER.png)
 Quand on appui, qu'on laisse appuyé (ou cliqué avec sa souris si on est sur un ordi) et que l'on glisse de haut en bas et de droite à gauche, on voit une grande règle métallique sous son doigt, et on va créer en dessinant une mélodie, haut/bas = hauteur de la note, et droite/gauche = vitesse des notes.
 Les mouvements sont enregistrés et peuvent tourner en boucle si on démute, permettant ainsi de créer facilement des petites mélodies.
 Le bouton blanc reset pour effacer son mouvement (et sa mélodie par la même occasion).
@@ -110,7 +111,7 @@ Le bouton on/off comme d'hab.
 Et le bouton justesse qui permet de s'accorder à la gamme harmonique préprogrammée.
 --------------------------------------------------------------------------------------------
 * La sonnerie, time-stretcheur granulaire à dispersion temporelle aléatoire :
-
+![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/Sonnerie.png)
 Quand on appui, qu'on laisse appuyé (ou cliqué avec sa souris si on est sur un ordi) et que l'on glisse de haut en bas et de droite à gauche, on voit une petite cuillère en bois sous son doigt, et on va jouer en dessinant le déroulé du son enregistré, haut/bas = dispersion des granules de son, et droite/gauche = position temporel du son enregistré.
 Les mouvements sont enregistrés et peuvent tourner en boucle si on démute, permettant ainsi de créer facilement des petites séquences.
 Le bouton blanc reset pour effacer son mouvement (et sa séquences par la même occasion).
