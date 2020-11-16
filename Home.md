@@ -1,7 +1,7 @@
-Schoolscape
+**# Schoolscape**
 Application musicale, pédagogique, scientifique et poétique
-
-Nous avons créé au “Lieu Multiple” une application musicale pédagogique, libre, et poêtique
+![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/01LogoSchoolscape.png)
+* Nous avons créé au “Lieu Multiple” une application musicale pédagogique, libre, et poêtique
 pour votre téléphone android (c'est tout bête)
 APK : https://github.com/MetaluNetProjects/Schoolscape/releases/download/v0.2/Schoolscape-android-release-v0.2.apk
 il faut juste accepter les sources inconnues (mais en fait c’est nous, vous nous connaissez) …
@@ -10,38 +10,39 @@ Code source : https://github.com/MetaluNetProjects/Schoolscape :
 Et tout est expliqué sur le wiki et en bas de cette page :
 https://github.com/MetaluNetProjects/Schoolscape/wiki
 
-Quelques petites vidéos sur l'ancêtre de schollscape “Homescape” qui partage en grande partie les mêmes fonctionnalités:
+* Quelques petites vidéos sur l'ancêtre de schollscape “Homescape” qui partage en grande partie les mêmes fonctionnalités:
 https://www.youtube.com/watch?v=juwJacWNpjo
 https://www.youtube.com/watch?v=ORGLBWzQhHw&t=33s
 https://www.youtube.com/watch?v=HMpsf9Nva6k&t=23s
 
-Comment ça marche :
+* Comment ça marche :
 Description
 Schoolscape permet de faire de la musique (pour sur...) avec 10 instruments qui utilisent comme matière première des sons que l'on enregistre depuis l'application, ou ceux fournis avec, une fois qu'on est prêt, on peut enregistrer ses propres créations pour les téléverser sur notre serveur, pour que tout le monde puisse les réécouter. On peut aussi enregistrer ses propres ensembles de 10 sons (set), et en charger d'autres, ainsi que des nouveaux modes (la voix qui vous guidera tout le long).
 Et en plus, mesdames et messieurs, on peut en jouer à plusieurs en même temps, car les ordi/android se synchronisent ensemble sur le wifi avec ableton link , et ça peut aussi se synchroniser avec ninjajamm , Beatonal , G-Stomper Rhythm , SNAP (toutes gratuites android ou ios), avec live ableton, ou tout ce qui utilise link , mais il n'y en a pas tant que ça, c'est un concept assez récent…
 Utilisation
-À l'ouverture, on arrive sur la page de jeu, c'est une console de mixage (avec des faders en haricot) pour muter (couper), et démuter (ouvrir) les tranches (sons), il suffit d'appuyer sur les haricots d'une manière brève et sans bouger, quand on bouge et qu'on laisse appuyé en même temps, ça monte et ça baisse le fader de volume du son.
 
+À l'ouverture, on arrive sur la page de jeu, c'est une console de mixage (avec des faders en punaise) pour muter (couper), et démuter (ouvrir) les tranches (sons), il suffit d'appuyer sur les punaises d'une manière brève et sans bouger, quand on bouge et qu'on laisse appuyé en même temps, ça monte et ça baisse le fader de volume du son.
+![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/Page-Jeu.png)
 Pour jouer d'un instrument, il faut appuyer sur les petits logos de la barre du bas, il y en a 10.
-
+![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/BarreInstruments.png)
 Sur chaque instrument, il y a une interface pour enregistrer le son qui fournit la matière sonore à l'instrument :
-
+![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/EnregistrementInstruments.png)
 Avec le VU-mètre on voit le niveau du micro, on peut régler le seuil de déclenchement automatique de l'enregistrement avec la petite aiguille verte./
 Le bouton record permet d'écouter le son chargé dans l’instrument.
 Le bouton rec lance l'enregistrement en 2 temps :
 En premier, on entend la voix du personnage que l'on a choisi (pour l'instant, il n'y a que moi) et qui vous demande de faire du son avec un objet spécifique, et d'une manière particulière.
 En second, on voit le bouton rec clignoter, ce qui veut dire que l'enregistrement commencera dès que le seuil (réglé avec la petite aiguille verte) sera franchi.
 Au bout d'une seconde se silence, l'enregistrement s’arrête tout seul et on peut l'écouter en appuyant sur play.
-Le Bureau du prof, découpeur automatique rythmique palindromique :
-
+* Le Bureau du prof, découpeur automatique rythmique palindromique :
+![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/Bureau.png)
 Avec le bouton de programmation de cette machine à laver, on change le type de séquence, on joue sur les effets etc…
 Le bouton essorage détermine la vitesse sur 5 positions.
 Le bouton option détermine l'attaque des fragments
 Le bouton rinçage plus change les fragments pour créer de nouveau rythmes
 Le bouton Départ différé multiplie les tempos par 3 , 6 , ou 9 pour faire du ternaire.
 Le bouton Départ/Pause pour muter ou démuter, comme le haricot.
-Le plateau de couverts, delay alternate à feedback infini :
-
+* Le plateau de couverts, delay alternate à feedback infini :
+![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/PLA.png)
 On appui et reste appuyé sur chaque type de couverts pour alimenter en différents événements rythmique la boucle du delay alternate qui répète les événements à l'endroit, puis à l'envers alternativement.
 Les cuillères, très lent et grave.
 Les fourchettes, lent et medium.
@@ -50,8 +51,8 @@ Les petites cuillères, très rapide et très aigus.
 Le minuteur pour régler one_shot/alterne, effets, taille de la boucle etc… (plein de trucs qui me restent à faire en grande partie)
 Le bouton on/off comme d'hab.
 le bouton blanc reset pour effacer et recommencer une nouvelle boucle.
-Les Casiers, découpeur automatique rythmique palindromique méchant:
-
+* Les Casiers, découpeur automatique rythmique palindromique méchant:
+![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/Casier.png)
 Avec le bouton watt de ce micro-onde, on change le type de séquence, on joue sur les effets etc…
 Le bouton min change la fréquence d'un grosse disto en band-pass.
 Le bouton ttaw change le pitch des fragments.
