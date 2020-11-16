@@ -56,11 +56,11 @@ le bouton blanc _reset_ pour effacer et recommencer une nouvelle boucle.
 * Les Casiers, découpeur automatique rythmique palindromique méchant:
 ![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/Casier.png)
 Avec le bouton _Prog_, on change le type de séquence, on joue sur les effets etc…
-Le bouton min change la fréquence d'un grosse disto en band-pass.
-Le bouton ttaw change le pitch des fragments.
-Le bouton nim change l’attaque des fragments.
-le bouton vitesse à 5 leds multiplie la vitesse.
-Et le bouton on/off.
+Le bouton _Disto_ change la fréquence d'un grosse disto en band-pass.
+Le bouton _Pitch_ change la hauteur des sons.
+Le bouton _Soft_ change l’attaque des sons.
+Le bouton _Speed_ à 5 leds multiplie la vitesse.
+Et le bouton _on/off_.
 --------------------------------------------------------------------------------------------
 * Le Plat de cantine, Track-pad mélodique auto-tuné :
 ![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/Plat.png)
