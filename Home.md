@@ -35,7 +35,6 @@ Au bout d'une seconde se silence, l'enregistrement s’arrête tout seul et on p
 --------------------------------------------------------------------------------------------
 * Le Bureau du prof, découpeur automatique rythmique palindromique :
 ![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/Bureau.png)
-
 Avec le bouton _Programme_ de ce bureau, on change le type de séquence, on joue sur les effets etc…
 Le bouton _Speed_ détermine la vitesse sur 5 positions.
 Le bouton _Soft_ détermine l'attaque des fragments.
