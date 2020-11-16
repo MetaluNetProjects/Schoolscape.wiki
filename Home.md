@@ -26,10 +26,8 @@ Pour jouer d'un instrument, il faut appuyer sur les petits logos de la barre du 
 ![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/BarreInstruments.png)
 Sur chaque instrument, il y a une interface pour enregistrer le son qui fournit la matière sonore à l'instrument :
 ![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/EnregistrementInstruments.png)
-Avec le VU-mètre on voit le niveau du micro, on peut régler le seuil de déclenchement automatique de l'enregistrement avec la petite aiguille verte.
-
-Le bouton record permet d'écouter le son chargé dans l’instrument.
-
+Avec le _VU-mètre_ on voit le niveau d'entrée du micro, on peut régler le seuil de déclenchement automatique de l'enregistrement avec la petite _aiguille rouge_ qui devient verte quand le niveau du micro dépasse le seuil.
+Le bouton _Play_ permet d'écouter le son chargé dans l’instrument.
 Le bouton rec lance l'enregistrement en 2 temps :
 En premier, on entend la voix du personnage que l'on a choisi (pour l'instant, il n'y a que moi) et qui vous demande de faire du son avec un objet spécifique, et d'une manière particulière.
 En second, on voit le bouton rec clignoter, ce qui veut dire que l'enregistrement commencera dès que le seuil (réglé avec la petite aiguille verte) sera franchi.
