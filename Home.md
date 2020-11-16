@@ -34,7 +34,6 @@ Le bouton rec lance l'enregistrement en 2 temps :
 En premier, on entend la voix du personnage que l'on a choisi (pour l'instant, il n'y a que moi) et qui vous demande de faire du son avec un objet spécifique, et d'une manière particulière.
 
 En second, on voit le bouton rec clignoter, ce qui veut dire que l'enregistrement commencera dès que le seuil (réglé avec la petite aiguille verte) sera franchi.
-
 Au bout d'une seconde se silence, l'enregistrement s’arrête tout seul et on peut l'écouter en appuyant sur play.
 --------------------------------------------------------------------------------------------
 * Le Bureau du prof, découpeur automatique rythmique palindromique :
