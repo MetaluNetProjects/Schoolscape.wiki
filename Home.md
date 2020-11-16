@@ -1,15 +1,15 @@
 **# Schoolscape**
 Application musicale, pédagogique, scientifique et poétique
 ![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/01LogoSchoolscape.png)
-* Nous avons créé au “Lieu Multiple” une application musicale pédagogique, libre, et poêtique
-pour votre téléphone android (c'est tout bête)
+Nous avons créé au “Lieu Multiple” une application musicale pédagogique, libre, et poètique.
+* Pour votre téléphone android (c'est tout bête)
 APK : https://github.com/MetaluNetProjects/Schoolscape/releases/download/v0.2/Schoolscape-android-release-v0.2.apk
 il faut juste accepter les sources inconnues (mais en fait c’est nous, vous nous connaissez) …
-pour votre ordinateur (c'est un peu plus compliqué, voir beaucoup plus...)
+* pour votre ordinateur (c'est un peu plus compliqué, voir beaucoup plus...)
 Code source : https://github.com/MetaluNetProjects/Schoolscape :
 Et tout est expliqué sur le wiki et en bas de cette page :
 https://github.com/MetaluNetProjects/Schoolscape/wiki
-
+---------------------------------------------------------------------------------------------
 * Quelques petites vidéos sur l'ancêtre de schollscape “Homescape” qui partage en grande partie les mêmes fonctionnalités:
 https://www.youtube.com/watch?v=juwJacWNpjo
 https://www.youtube.com/watch?v=ORGLBWzQhHw&t=33s
