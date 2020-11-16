@@ -37,13 +37,9 @@ Au bout d'une seconde se silence, l'enregistrement s’arrête tout seul et on p
 ![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/Bureau.png)
 
 Avec le bouton _Programme_ de ce bureau, on change le type de séquence, on joue sur les effets etc…
-
 Le bouton _Speed_ détermine la vitesse sur 5 positions.
-
 Le bouton _Soft_ détermine l'attaque des fragments.
-
 Le bouton _Tirage_ change les fragments pour créer de nouveau rythmes.
-
 Le bouton _Ternaire_ multiplie les tempos par 3 , 6 , ou 9 pour faire du ternaire.
 Le bouton _On/Off_ pour muter ou démuter, comme la punaise.
 --------------------------------------------------------------------------------------------
