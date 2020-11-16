@@ -19,8 +19,8 @@ https://www.youtube.com/watch?v=HMpsf9Nva6k&t=23s
 * Description
 Schoolscape permet de faire de la musique (pour sur...) avec 10 instruments qui utilisent comme matière première des sons que l'on enregistre depuis l'application, ou ceux fournis avec, une fois qu'on est prêt, on peut enregistrer ses propres créations pour les téléverser sur notre serveur, pour que tout le monde puisse les réécouter. On peut aussi enregistrer ses propres ensembles de 10 sons (set), et en charger d'autres, ainsi que des nouveaux modes (la voix qui vous guidera tout le long).
 Et en plus, mesdames et messieurs, on peut en jouer à plusieurs en même temps, car les ordi/android se synchronisent ensemble sur le wifi avec ableton link , et ça peut aussi se synchroniser avec ninjajamm , Beatonal , G-Stomper Rhythm , SNAP (toutes gratuites android ou ios), avec live ableton, ou tout ce qui utilise link , mais il n'y en a pas tant que ça, c'est un concept assez récent…
-* Utilisation
-À l'ouverture, on arrive sur la page de jeu, c'est une console de mixage (avec des faders en punaise) pour muter (couper), et démuter (ouvrir) les tranches (sons), il suffit d'appuyer sur les punaises d'une manière brève et sans bouger, quand on bouge et qu'on laisse appuyé en même temps, ça monte et ça baisse le fader de volume du son.
+**Utilisation :**
+* À l'ouverture, on arrive sur la page de jeu, c'est une console de mixage (avec des faders en punaise) pour muter (couper), et démuter (ouvrir) les tranches (sons), il suffit d'appuyer sur les punaises d'une manière brève et sans bouger, quand on bouge et qu'on laisse appuyé en même temps, ça monte et ça baisse le fader de volume du son.
 ![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/Page-Jeu.png)
 Pour jouer d'un instrument, il faut appuyer sur les petits logos de la barre du bas, il y en a 10.
 ![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/BarreInstruments.png)
