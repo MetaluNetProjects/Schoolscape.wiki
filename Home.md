@@ -45,7 +45,6 @@ Le bouton _Soft_ détermine l'attaque des fragments.
 Le bouton _Tirage_ change les fragments pour créer de nouveau rythmes.
 
 Le bouton _Ternaire_ multiplie les tempos par 3 , 6 , ou 9 pour faire du ternaire.
-
 Le bouton _On/Off_ pour muter ou démuter, comme la punaise.
 --------------------------------------------------------------------------------------------
 * Le plateau de couverts, delay alternate à feedback infini :
