@@ -14,7 +14,7 @@ https://github.com/MetaluNetProjects/Schoolscape/wiki
 https://www.youtube.com/watch?v=juwJacWNpjo
 https://www.youtube.com/watch?v=ORGLBWzQhHw&t=33s
 https://www.youtube.com/watch?v=HMpsf9Nva6k&t=23s
-------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------
 **Comment ça marche :**
 * Description
 Schoolscape permet de faire de la musique (pour sur...) avec 10 instruments qui utilisent comme matière première des sons que l'on enregistre depuis l'application, ou ceux fournis avec, une fois qu'on est prêt, on peut enregistrer ses propres créations pour les téléverser sur notre serveur, pour que tout le monde puisse les réécouter. On peut aussi enregistrer ses propres ensembles de 10 sons (set), et en charger d'autres, ainsi que des nouveaux modes (la voix qui vous guidera tout le long).
@@ -33,6 +33,7 @@ Le bouton rec lance l'enregistrement en 2 temps :
 En premier, on entend la voix du personnage que l'on a choisi (pour l'instant, il n'y a que moi) et qui vous demande de faire du son avec un objet spécifique, et d'une manière particulière.
 En second, on voit le bouton rec clignoter, ce qui veut dire que l'enregistrement commencera dès que le seuil (réglé avec la petite aiguille verte) sera franchi.
 Au bout d'une seconde se silence, l'enregistrement s’arrête tout seul et on peut l'écouter en appuyant sur play.
+--------------------------------------------------------------------------------------------
 * Le Bureau du prof, découpeur automatique rythmique palindromique :
 ![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/Bureau.png)
 Avec le bouton _Programme_ de ce bureau, on change le type de séquence, on joue sur les effets etc…
@@ -41,39 +42,44 @@ Le bouton _Soft_ détermine l'attaque des fragments
 Le bouton _Tirage_ change les fragments pour créer de nouveau rythmes
 Le bouton _Ternaire_ multiplie les tempos par 3 , 6 , ou 9 pour faire du ternaire.
 Le bouton _On/Off_ pour muter ou démuter, comme la punaise.
+--------------------------------------------------------------------------------------------
 * Le plateau de couverts, delay alternate à feedback infini :
 ![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/PLA.png)
 On appui et reste appuyé sur chaque type de couverts pour alimenter en différents événements rythmique la boucle du delay alternate qui répète les événements à l'endroit, puis à l'envers alternativement.
-Les cuillères, très lent et grave.
-Les fourchettes, lent et medium.
-Les couteaux, rapide et aigus.
-Les petites cuillères, très rapide et très aigus.
-Le minuteur pour régler one_shot/alterne, effets, taille de la boucle etc… (plein de trucs qui me restent à faire en grande partie)
-Le bouton on/off comme d'hab.
-le bouton blanc reset pour effacer et recommencer une nouvelle boucle.
+Les _cuillères_, très lent et grave.
+Les _fourchettes_, lent et medium.
+Les _couteaux_, rapide et aigus.
+Les _petites cuillères_, très rapide et très aigus.
+Le minuteur _FX_ pour régler one_shot/alterne, effets, taille de la boucle etc… (plein de trucs qui me restent à faire en grande partie)
+Le bouton _on/off _comme d'hab.
+le bouton blanc _reset_ pour effacer et recommencer une nouvelle boucle.
+--------------------------------------------------------------------------------------------
 * Les Casiers, découpeur automatique rythmique palindromique méchant:
 ![](https://github.com/MetaluNetProjects/Schoolscape/blob/master/WikiCollec/Casier.png)
-Avec le bouton watt de ce micro-onde, on change le type de séquence, on joue sur les effets etc…
+Avec le bouton _Prog_, on change le type de séquence, on joue sur les effets etc…
 Le bouton min change la fréquence d'un grosse disto en band-pass.
 Le bouton ttaw change le pitch des fragments.
 Le bouton nim change l’attaque des fragments.
 le bouton vitesse à 5 leds multiplie la vitesse.
 Et le bouton on/off.
-Le Plat de cantine, Track-pad mélodique auto-tuné :
+--------------------------------------------------------------------------------------------
+* Le Plat de cantine, Track-pad mélodique auto-tuné :
 
 Quand on appui, qu'on laisse appuyé (ou cliqué avec sa souris si on est sur un ordi) et que l'on glisse de haut en bas et de droite à gauche, on voit un petit bidon sous son doigt, et on va créer en dessinant une mélodie, haut/bas = hauteur de la note, et droite/gauche = vitesse des notes.
 Les mouvements sont enregistrés et peuvent tourner en boucle si on démute, permettant ainsi de créer facilement des petites mélodies.
 Le bouton blanc reset pour effacer son mouvement (et sa mélodie par la même occasion).
 Le bouton on/off comme d'hab.
 Et le bouton justesse qui permet de s'accorder à l'accord harmonique préprogrammé.
-Le Portail, time-stretcheur granulaire à dispersion temporelle aléatoire :
+--------------------------------------------------------------------------------------------
+* Le Portail, time-stretcheur granulaire à dispersion temporelle aléatoire :
 
 Quand on appui, qu'on laisse appuyé (ou cliqué avec sa souris si on est sur un ordi) et que l'on glisse de haut en bas et de droite à gauche, on voit une petite cuillère en bois sous son doigt, et on va jouer en dessinant le déroulé du son enregistré, haut/bas = dispersion des granules de son, et droite/gauche = position temporel du son enregistré.
 Les mouvements sont enregistrés et peuvent tourner en boucle si on démute, permettant ainsi de créer facilement des petites séquences.
 Le bouton blanc reset pour effacer son mouvement (et sa séquences par la même occasion).
 Le bouton on/off comme d'hab.
 Et le bouton programmation qui permet de changer le type de stretch et d'effets
-Les Béchers, Track-pad de basse mélodique auto-tuné :
+--------------------------------------------------------------------------------------------
+* Les Béchers, Track-pad de basse mélodique auto-tuné :
 
 Quand on appui, qu'on laisse appuyé (ou cliqué avec sa souris si on est sur un ordi) et que l'on glisse de haut en bas et de droite à gauche, on voit un petit débouche-chiotte sous son doigt, et on va créer en dessinant une mélodie, haut/bas = hauteur de la note, et droite/gauche = vitesse des notes.
 Les mouvements sont enregistrés et peuvent tourner en boucle si on démute, permettant ainsi de créer facilement des petites mélodies.
@@ -87,44 +93,49 @@ Les mouvements sont enregistrés et peuvent tourner en boucle si on démute, per
 Le bouton blanc reset pour effacer son mouvement (et sa mélodie par la même occasion).
 Le bouton on/off comme d'hab.
 Et le bouton justesse qui permet de s'accorder à la gamme harmonique préprogrammée.
-Le Sifflet, Track-pad mélodique auto-tuné :
+--------------------------------------------------------------------------------------------
+* Le Sifflet, Track-pad mélodique auto-tuné :
 
 Quand on appui, qu'on laisse appuyé (ou cliqué avec sa souris si on est sur un ordi) et que l'on glisse de haut en bas et de droite à gauche, on voit un aspirateur sous son doigt, et on va créer en dessinant une mélodie, haut/bas = hauteur de la note, et droite/gauche = vitesse des notes.
 Les mouvements sont enregistrés et peuvent tourner en boucle si on démute, permettant ainsi de créer facilement des petites mélodies.
 Le bouton blanc reset pour effacer son mouvement (et sa mélodie par la même occasion).
 Le bouton on/off comme d'hab.
 Et le bouton justesse qui permet de s'accorder à l'accord harmonique préprogrammé
-Les verres, Track-pad de soliste mélodique auto-tuné :
+--------------------------------------------------------------------------------------------
+* Les verres, Track-pad de soliste mélodique auto-tuné :
 
 Quand on appui, qu'on laisse appuyé (ou cliqué avec sa souris si on est sur un ordi) et que l'on glisse de haut en bas et de droite à gauche, on voit une grande règle métallique sous son doigt, et on va créer en dessinant une mélodie, haut/bas = hauteur de la note, et droite/gauche = vitesse des notes.
 Les mouvements sont enregistrés et peuvent tourner en boucle si on démute, permettant ainsi de créer facilement des petites mélodies.
 Le bouton blanc reset pour effacer son mouvement (et sa mélodie par la même occasion).
 Le bouton on/off comme d'hab.
 Et le bouton justesse qui permet de s'accorder à la gamme harmonique préprogrammée.
-La sonnerie, time-stretcheur granulaire à dispersion temporelle aléatoire :
+--------------------------------------------------------------------------------------------
+* La sonnerie, time-stretcheur granulaire à dispersion temporelle aléatoire :
 
 Quand on appui, qu'on laisse appuyé (ou cliqué avec sa souris si on est sur un ordi) et que l'on glisse de haut en bas et de droite à gauche, on voit une petite cuillère en bois sous son doigt, et on va jouer en dessinant le déroulé du son enregistré, haut/bas = dispersion des granules de son, et droite/gauche = position temporel du son enregistré.
 Les mouvements sont enregistrés et peuvent tourner en boucle si on démute, permettant ainsi de créer facilement des petites séquences.
 Le bouton blanc reset pour effacer son mouvement (et sa séquences par la même occasion).
 Le bouton on/off comme d'hab.
 Et le bouton programmation qui permet de changer le type de stretch et d'effets.
-Depuis la page de jeu (logo note), on peut accéder à la page de paramétrage (logo engrenage), sur laquelle on peut :
+--------------------------------------------------------------------------------------------
+* Depuis la page de jeu (logo note), on peut accéder à la page de paramétrage (logo engrenage), sur laquelle on peut :
 
-Choisir son perso, la voix qui vous guidera pour les enregistrements etc…
+* Choisir son perso, la voix qui vous guidera pour les enregistrements etc…
 
 Et on peut aussi en créer ou en éditer un si on a bien dé-locké.
 
-Charger ou sauver un ensemble de sons pré-enregistrés,on peut aussi éditer un ensemble si on a bien dé-locké.
+* Charger ou sauver un ensemble de sons pré-enregistrés,on peut aussi éditer un ensemble si on a bien dé-locké.
  
 Pour dé-locker, il faut appuyer sur le petit cadenas en haut à droite et glisser sur la gauche sur toute la longueur, Quand on a fait ça, on peut voir que le cadenas est ouvert.
 
-Charger des enchaînements de tablatures pré-écrites et des tempos en choisissant une song et en se laissant guider en anglais pourri. Quand on a chargé une song, on choisi sa part, et on appui sur play pour lancer la song.
+* Charger des enchaînements de tablatures pré-écrites et des tempos en choisissant une song et en se laissant guider en anglais pourri. Quand on a chargé une song, on choisi sa part, et on appui sur play pour lancer la song.
  
 Si on appuie sur le point d’interrogation, on peut voir si d'autres androids ou ordis sont connectés
 En appuyant sur EDIT on peut régler le tempo, pour régler la note de basse, les notes d'accord, et les notes de la gamme, il faut appuyer simultanément sur les boutons BASS , CHORD , ou GAMME , et sur le clavier virtuel. On peut aussi régler la latence de la synchronisation pour se caler plus précisément sur le tempo en ms avec "lat."
 
 Le bouton AUDIO ON déclenche le métronome.
-En appuyant sur la cassette Mixtape, on peut sélectionner une mixtape et appuyer sur OK pour l'écouter
+--------------------------------------------------------------------------------------------
+* En appuyant sur la cassette Mixtape, on peut sélectionner une mixtape et appuyer sur OK pour l'écouter
 
 Et on peut en créer une nouvelle en appuyant sur +
 
@@ -137,8 +148,8 @@ Pour récupérer les fichiers audio de vos mixtapes:
 Il vous faudra aller avec un explorateur de fichier vers:
 /Android/data/net.Metalu.Schoolscape/files/pd/data/mixtape/VotreMixtapeAvecLaDate ,
 et récupérer le fichier mixtape.wav se trouvant dans le dossier, que vous devrez ensuite transformer en mp3 (il y a pléthore d'appli sur le store ou de sites web pour faire ça), pour pouvoir l'envoyer en mail à qui vous voulez, mais particulièrement à moi, à mon adresse : al1@metalu.net , et je les écouterais avec délectation, et je les enverrai sur radio EMF, la radio podcast de l'espace Mendes France. C'est sur c'est pas simple, mais c'est pas non-plus insurmontable, par la suite, on devrait faire un truc plus simple… Mais bon.
-
-Informations
+--------------------------------------------------------------------------------------------
+* Informations
 Site web officiel : https://github.com/MetaluNetProjects/Schoolscape Image .
 Licence : GNU GPL.
 Plateforme : GNU linux Android Mac.
